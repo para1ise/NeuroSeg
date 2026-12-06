@@ -1,0 +1,267 @@
+{
+  "run": {
+    "fold": 0,
+    "baseline_train_cases": 40,
+    "validation_cases": 8,
+    "calibration_stride": 4
+  },
+  "calibration": {
+    "thresholds": {
+      "t_wt": 1.5,
+      "t_tc": 0.5,
+      "t_et": 0.5
+    },
+    "calibration_dsc": 0.49444351539832293
+  },
+  "validation": {
+    "WT": {
+      "dsc_mean": 0.5469611450720908,
+      "dsc_n": 8,
+      "case_recall": 1.0,
+      "case_recall_detected": 8,
+      "case_recall_total": 8,
+      "case_recall_misses": 0
+    },
+    "TC": {
+      "dsc_mean": 0.37907256655319543,
+      "dsc_n": 8,
+      "case_recall": 1.0,
+      "case_recall_detected": 8,
+      "case_recall_total": 8,
+      "case_recall_misses": 0
+    },
+    "ET": {
+      "dsc_mean": 0.43244524288113595,
+      "dsc_n": 8,
+      "case_recall": 1.0,
+      "case_recall_detected": 8,
+      "case_recall_total": 8,
+      "case_recall_misses": 0
+    },
+    "macro": {
+      "dsc_mean": 0.4528263181688074
+    }
+  },
+  "per_case": {
+    "BraTS2021_00412": {
+      "WT": {
+        "dsc": 0.7052077931698645,
+        "truth_voxels": 50946,
+        "pred_voxels": 84044,
+        "detected": true
+      },
+      "TC": {
+        "dsc": 0.0035620743844944997,
+        "truth_voxels": 22,
+        "pred_voxels": 9523,
+        "detected": true
+      },
+      "ET": {
+        "dsc": 0.0035620743844944997,
+        "truth_voxels": 22,
+        "pred_voxels": 9523,
+        "detected": true
+      }
+    },
+    "BraTS2021_01173": {
+      "WT": {
+        "dsc": 0.6255928500194128,
+        "truth_voxels": 66357,
+        "pred_voxels": 65000,
+        "detected": true
+      },
+      "TC": {
+        "dsc": 0.0011317017965766021,
+        "truth_voxels": 17181,
+        "pred_voxels": 11095,
+        "detected": true
+      },
+      "ET": {
+        "dsc": 0.0010776829815895823,
+        "truth_voxels": 40,
+        "pred_voxels": 11095,
+        "detected": true
+      }
+    },
+    "BraTS2021_00000": {
+      "WT": {
+        "dsc": 0.4648951092066526,
+        "truth_voxels": 57305,
+        "pred_voxels": 72449,
+        "detected": true
+      },
+      "TC": {
+        "dsc": 0.5197062070951947,
+        "truth_voxels": 44469,
+        "pred_voxels": 18024,
+        "detected": true
+      },
+      "ET": {
+        "dsc": 0.6051423505073392,
+        "truth_voxels": 32731,
+        "pred_voxels": 18024,
+        "detected": true
+      }
+    },
+    "BraTS2021_00014": {
+      "WT": {
+        "dsc": 0.06227730156245684,
+        "truth_voxels": 38358,
+        "pred_voxels": 70253,
+        "detected": true
+      },
+      "TC": {
+        "dsc": 0.07729091441397481,
+        "truth_voxels": 2559,
+        "pred_voxels": 7688,
+        "detected": true
+      },
+      "ET": {
+        "dsc": 0.07730600292825769,
+        "truth_voxels": 2557,
+        "pred_voxels": 7688,
+        "detected": true
+      }
+    },
+    "BraTS2021_00016": {
+      "WT": {
+        "dsc": 0.7389523465993347,
+        "truth_voxels": 74546,
+        "pred_voxels": 50209,
+        "detected": true
+      },
+      "TC": {
+        "dsc": 0.6131735959844682,
+        "truth_voxels": 23300,
+        "pred_voxels": 18936,
+        "detected": true
+      },
+      "ET": {
+        "dsc": 0.7355042680999051,
+        "truth_voxels": 12694,
+        "pred_voxels": 18936,
+        "detected": true
+      }
+    },
+    "BraTS2021_00020": {
+      "WT": {
+        "dsc": 0.6783046605713058,
+        "truth_voxels": 59921,
+        "pred_voxels": 70342,
+        "detected": true
+      },
+      "TC": {
+        "dsc": 0.6015287118925312,
+        "truth_voxels": 32048,
+        "pred_voxels": 24601,
+        "detected": true
+      },
+      "ET": {
+        "dsc": 0.7145523217062875,
+        "truth_voxels": 20409,
+        "pred_voxels": 24601,
+        "detected": true
+      }
+    },
+    "BraTS2021_00030": {
+      "WT": {
+        "dsc": 0.7737658723560659,
+        "truth_voxels": 117996,
+        "pred_voxels": 110546,
+        "detected": true
+      },
+      "TC": {
+        "dsc": 0.5816194256237555,
+        "truth_voxels": 39404,
+        "pred_voxels": 35425,
+        "detected": true
+      },
+      "ET": {
+        "dsc": 0.6666347228877176,
+        "truth_voxels": 27185,
+        "pred_voxels": 35425,
+        "detected": true
+      }
+    },
+    "BraTS2021_00044": {
+      "WT": {
+        "dsc": 0.32669322709163345,
+        "truth_voxels": 16636,
+        "pred_voxels": 64186,
+        "detected": true
+      },
+      "TC": {
+        "dsc": 0.6345679012345679,
+        "truth_voxels": 5436,
+        "pred_voxels": 8334,
+        "detected": true
+      },
+      "ET": {
+        "dsc": 0.6557825195534969,
+        "truth_voxels": 4835,
+        "pred_voxels": 8334,
+        "detected": true
+      }
+    }
+  },
+  "subgroups": {
+    "ET_lt_1ml": {
+      "WT": {
+        "dsc_mean": 0.6654003215946387,
+        "dsc_n": 2,
+        "case_recall": 1.0,
+        "case_recall_detected": 2,
+        "case_recall_total": 2,
+        "case_recall_misses": 0
+      },
+      "TC": {
+        "dsc_mean": 0.002346888090535551,
+        "dsc_n": 2,
+        "case_recall": 1.0,
+        "case_recall_detected": 2,
+        "case_recall_total": 2,
+        "case_recall_misses": 0
+      },
+      "ET": {
+        "dsc_mean": 0.002319878683042041,
+        "dsc_n": 2,
+        "case_recall": 1.0,
+        "case_recall_detected": 2,
+        "case_recall_total": 2,
+        "case_recall_misses": 0
+      },
+      "macro": {
+        "dsc_mean": 0.22335569612273876
+      }
+    },
+    "ET_lt_100_voxels": {
+      "WT": {
+        "dsc_mean": 0.6654003215946387,
+        "dsc_n": 2,
+        "case_recall": 1.0,
+        "case_recall_detected": 2,
+        "case_recall_total": 2,
+        "case_recall_misses": 0
+      },
+      "TC": {
+        "dsc_mean": 0.002346888090535551,
+        "dsc_n": 2,
+        "case_recall": 1.0,
+        "case_recall_detected": 2,
+        "case_recall_total": 2,
+        "case_recall_misses": 0
+      },
+      "ET": {
+        "dsc_mean": 0.002319878683042041,
+        "dsc_n": 2,
+        "case_recall": 1.0,
+        "case_recall_detected": 2,
+        "case_recall_total": 2,
+        "case_recall_misses": 0
+      },
+      "macro": {
+        "dsc_mean": 0.22335569612273876
+      }
+    }
+  }
+}

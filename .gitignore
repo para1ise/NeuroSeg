@@ -1,2 +1,8 @@
 .eda/
 .ipynb_checkpoints/
+.run_data/
+runs/
+*.pt
+.deps/
+.precommit-cache/
+__pycache__/
