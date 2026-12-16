@@ -1,0 +1,106 @@
+{
+  "server": {
+    "status": "ready",
+    "backend": "segresnet",
+    "device": "cuda:0"
+  },
+  "artifact_sha256": "2ecdbfea5590c12119d81dfae0f764087661eaf79d0760a667746762d3707c13",
+  "environment": {
+    "platform": "Windows-10-10.0.19045-SP0",
+    "python": "3.11.13",
+    "physical_cores": 6,
+    "logical_cpus": 12,
+    "total_ram_bytes": 16867012608,
+    "packages": {
+      "torch": "2.3.0",
+      "monai": "1.4.0",
+      "numpy": "2.4.6",
+      "nibabel": "5.5.0",
+      "fastapi": "0.168.1",
+      "uvicorn": "0.58.0",
+      "httpx": "0.29.0"
+    }
+  },
+  "cases": [
+    {
+      "id": "BraTS2021_00412",
+      "compressed_inputs_bytes": 4281044
+    },
+    {
+      "id": "BraTS2021_01173",
+      "compressed_inputs_bytes": 4230056
+    },
+    {
+      "id": "BraTS2021_00014",
+      "compressed_inputs_bytes": 4983077
+    }
+  ],
+  "warmup_requests": 3,
+  "phases": [
+    {
+      "concurrency": 1,
+      "requests": 24,
+      "duration_s": 49.63945909999893,
+      "statuses": {
+        "200": 24
+      },
+      "errors": 0,
+      "successful_rps": 0.48348633194515445,
+      "mean_ms": 2068.289945836417,
+      "p50_ms": 2032.1002500058967,
+      "p95_ms": 2174.4254850047582,
+      "p99_ms": 2339.410032996675,
+      "peak_server_rss_bytes": 1333522432,
+      "peak_cuda_allocated_bytes": 220407296
+    },
+    {
+      "concurrency": 2,
+      "requests": 24,
+      "duration_s": 48.18519260000903,
+      "statuses": {
+        "200": 24
+      },
+      "errors": 0,
+      "successful_rps": 0.49807832458462564,
+      "mean_ms": 3931.99473749822,
+      "p50_ms": 4017.9671999940183,
+      "p95_ms": 4048.3190450060647,
+      "p99_ms": 4062.5485189996834,
+      "peak_server_rss_bytes": 1327616000,
+      "peak_cuda_allocated_bytes": 220407296
+    },
+    {
+      "concurrency": 4,
+      "requests": 24,
+      "duration_s": 48.13715519999096,
+      "statuses": {
+        "200": 24
+      },
+      "errors": 0,
+      "successful_rps": 0.4985753707357536,
+      "mean_ms": 7525.193975001457,
+      "p50_ms": 7998.804900009418,
+      "p95_ms": 8097.115260001738,
+      "p99_ms": 8125.274682994204,
+      "peak_server_rss_bytes": 1342976000,
+      "peak_cuda_allocated_bytes": 220407296
+    },
+    {
+      "concurrency": 8,
+      "requests": 24,
+      "duration_s": 24.24395590000495,
+      "statuses": {
+        "200": 12,
+        "429": 12
+      },
+      "errors": 12,
+      "successful_rps": 0.4949687274426015,
+      "mean_ms": 7080.788508331655,
+      "p50_ms": 8047.287949993915,
+      "p95_ms": 8140.454654994392,
+      "p99_ms": 8159.294530994812,
+      "peak_server_rss_bytes": 1298616320,
+      "peak_cuda_allocated_bytes": 220407296
+    }
+  ]
+}
