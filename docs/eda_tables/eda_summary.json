@@ -1,0 +1,86 @@
+{
+  "n_cases_total": 1251,
+  "n_cases_ok": 1251,
+  "n_cases_incomplete_in_archive": 0,
+  "disk_gb_flair_t1ce_seg": 6.7,
+  "shape_unique": [
+    "240x240x155"
+  ],
+  "spacing_unique_flair": [
+    "1x1x1"
+  ],
+  "spacing_unique_t1ce": [
+    "1x1x1"
+  ],
+  "orientation_unique": [
+    "LPS"
+  ],
+  "qc_violations": {
+    "Все 3 файла (FLAIR, T1ce, seg) читаются": 0,
+    "shape FLAIR == T1ce == seg": 0,
+    "shape == 240x240x155": 0,
+    "spacing == 1x1x1 мм (все файлы)": 0,
+    "spacing совпадает между FLAIR/T1ce/seg": 0,
+    "affine совпадает между FLAIR/T1ce/seg": 0,
+    "NaN в FLAIR": 0,
+    "NaN в T1ce": 0,
+    "Inf в FLAIR/T1ce": 0,
+    "Отрицательные интенсивности (FLAIR/T1ce)": 5,
+    "Метки вне {0,1,2,4}": 0,
+    "Пустая разметка (опухоль не найдена)": 0,
+    "Вокселей WT вне ненулевой области мозга": 7,
+    "Пустой снимок (весь мозг = 0)": 0
+  },
+  "brain_pct_of_volume_mean": 16.5,
+  "brain_bbox_pct_of_volume_mean": 36.6,
+  "global_pct_of_brain_WT": 6.5,
+  "global_pct_of_brain_TC": 2.42,
+  "global_pct_of_brain_ET": 1.45,
+  "wt_ml_median_p5_p95": [
+    89.3,
+    17.5,
+    196.5
+  ],
+  "tc_ml_median_p5_p95": [
+    28.3,
+    2.1,
+    94.6
+  ],
+  "et_ml_median_p5_p95": [
+    17.3,
+    0.7,
+    57.7
+  ],
+  "n_without_ET": 33,
+  "pct_without_ET": 2.6,
+  "n_ET_lt_100_vox": 5,
+  "n_without_TC": 6,
+  "pct_multi_component_WT": 71.2,
+  "wt_bbox_max_mm_median_p95_max": [
+    85.0,
+    124.0,
+    166.0
+  ],
+  "intensity_p99_CV_pct": {
+    "FLAIR": 436.0,
+    "T1ce": 944.4
+  },
+  "intensity_p99_max_over_min": {
+    "FLAIR": 2727.9,
+    "T1ce": 12378.3
+  },
+  "fold_sizes": [
+    251,
+    250,
+    250,
+    250,
+    250
+  ],
+  "fold_share_without_ET_pct": [
+    2.8,
+    0.8,
+    1.6,
+    3.6,
+    4.4
+  ]
+}
