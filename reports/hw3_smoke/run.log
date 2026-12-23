@@ -1,0 +1,45 @@
+2026-12-06 16:14:28,271 INFO fold=0 baseline_train=40 model_train=8 validation=8
+2026-12-06 16:14:28,272 INFO validation_ids=['BraTS2021_00412', 'BraTS2021_01173', 'BraTS2021_00000', 'BraTS2021_00014', 'BraTS2021_00016', 'BraTS2021_00020', 'BraTS2021_00030', 'BraTS2021_00044']
+2026-12-06 16:15:06,190 INFO baseline thresholds={'t_wt': 1.5, 't_tc': 0.5, 't_et': 0.5} calibration_dsc=0.4944
+2026-12-06 16:15:06,192 INFO baseline validation={'WT': {'dsc_mean': 0.5469611450720908, 'dsc_n': 8, 'case_recall': 1.0, 'case_recall_detected': 8, 'case_recall_total': 8, 'case_recall_misses': 0}, 'TC': {'dsc_mean': 0.37907256655319543, 'dsc_n': 8, 'case_recall': 1.0, 'case_recall_detected': 8, 'case_recall_total': 8, 'case_recall_misses': 0}, 'ET': {'dsc_mean': 0.43244524288113595, 'dsc_n': 8, 'case_recall': 1.0, 'case_recall_detected': 8, 'case_recall_total': 8, 'case_recall_misses': 0}, 'macro': {'dsc_mean': 0.4528263181688074}}
+2026-12-06 16:15:33,013 INFO model validation 1/8 case=BraTS2021_00412
+2026-12-06 16:15:44,122 INFO model validation 2/8 case=BraTS2021_01173
+2026-12-06 16:15:55,333 INFO model validation 3/8 case=BraTS2021_00000
+2026-12-06 16:16:06,512 INFO model validation 4/8 case=BraTS2021_00014
+2026-12-06 16:16:17,547 INFO model validation 5/8 case=BraTS2021_00016
+2026-12-06 16:16:29,313 INFO model validation 6/8 case=BraTS2021_00020
+2026-12-06 16:16:43,732 INFO model validation 7/8 case=BraTS2021_00030
+2026-12-06 16:16:54,755 INFO model validation 8/8 case=BraTS2021_00044
+2026-12-06 16:16:54,760 INFO segresnet history={'epoch': 1, 'loss': 1.6011598110198975, 'steps': 8}
+2026-12-06 16:16:54,761 INFO segresnet validation={'WT': {'dsc_mean': 0.0820487694242937, 'dsc_n': 8, 'case_recall': 1.0, 'case_recall_detected': 8, 'case_recall_total': 8, 'case_recall_misses': 0}, 'TC': {'dsc_mean': 0.06598164581798205, 'dsc_n': 8, 'case_recall': 1.0, 'case_recall_detected': 8, 'case_recall_total': 8, 'case_recall_misses': 0}, 'ET': {'dsc_mean': 0.0824362761808574, 'dsc_n': 8, 'case_recall': 1.0, 'case_recall_detected': 8, 'case_recall_total': 8, 'case_recall_misses': 0}, 'macro': {'dsc_mean': 0.07682223047437771}}
+2026-12-06 16:16:54,762 INFO completed smoke run
+2026-12-06 16:29:08,645 INFO fold=0 baseline_train=40 model_train=8 validation=8
+2026-12-06 16:29:08,646 INFO validation_ids=['BraTS2021_00412', 'BraTS2021_01173', 'BraTS2021_00000', 'BraTS2021_00014', 'BraTS2021_00016', 'BraTS2021_00020', 'BraTS2021_00030', 'BraTS2021_00044']
+2026-12-06 16:29:39,117 INFO baseline thresholds={'t_wt': 1.5, 't_tc': 0.5, 't_et': 0.5} calibration_dsc=0.4944
+2026-12-06 16:29:39,118 INFO baseline validation={'WT': {'dsc_mean': 0.5469611450720908, 'dsc_n': 8, 'case_recall': 1.0, 'case_recall_detected': 8, 'case_recall_total': 8, 'case_recall_misses': 0}, 'TC': {'dsc_mean': 0.37907256655319543, 'dsc_n': 8, 'case_recall': 1.0, 'case_recall_detected': 8, 'case_recall_total': 8, 'case_recall_misses': 0}, 'ET': {'dsc_mean': 0.43244524288113595, 'dsc_n': 8, 'case_recall': 1.0, 'case_recall_detected': 8, 'case_recall_total': 8, 'case_recall_misses': 0}, 'macro': {'dsc_mean': 0.4528263181688074}}
+2026-12-06 16:30:03,333 INFO model validation 1/8 case=BraTS2021_00412
+2026-12-06 16:30:14,249 INFO model validation 2/8 case=BraTS2021_01173
+2026-12-06 16:30:25,203 INFO model validation 3/8 case=BraTS2021_00000
+2026-12-06 16:30:36,103 INFO model validation 4/8 case=BraTS2021_00014
+2026-12-06 16:30:47,643 INFO model validation 5/8 case=BraTS2021_00016
+2026-12-06 16:30:59,154 INFO model validation 6/8 case=BraTS2021_00020
+2026-12-06 16:31:13,623 INFO model validation 7/8 case=BraTS2021_00030
+2026-12-06 16:31:24,605 INFO model validation 8/8 case=BraTS2021_00044
+2026-12-06 16:31:24,610 INFO segresnet history={'epoch': 1, 'loss': 1.6011598110198975, 'steps': 8}
+2026-12-06 16:31:24,610 INFO segresnet validation={'WT': {'dsc_mean': 0.0820487694242937, 'dsc_n': 8, 'case_recall': 1.0, 'case_recall_detected': 8, 'case_recall_total': 8, 'case_recall_misses': 0}, 'TC': {'dsc_mean': 0.06598164581798205, 'dsc_n': 8, 'case_recall': 1.0, 'case_recall_detected': 8, 'case_recall_total': 8, 'case_recall_misses': 0}, 'ET': {'dsc_mean': 0.0824362761808574, 'dsc_n': 8, 'case_recall': 1.0, 'case_recall_detected': 8, 'case_recall_total': 8, 'case_recall_misses': 0}, 'macro': {'dsc_mean': 0.07682223047437771}}
+2026-12-06 16:31:24,611 INFO completed smoke run
+2026-12-06 16:45:48,723 INFO fold=0 baseline_train=40 model_train=8 validation=8
+2026-12-06 16:45:48,725 INFO validation_ids=['BraTS2021_00412', 'BraTS2021_01173', 'BraTS2021_00000', 'BraTS2021_00014', 'BraTS2021_00016', 'BraTS2021_00020', 'BraTS2021_00030', 'BraTS2021_00044']
+2026-12-06 16:46:19,919 INFO baseline thresholds={'t_wt': 1.5, 't_tc': 0.5, 't_et': 0.5} calibration_dsc=0.4944
+2026-12-06 16:46:19,920 INFO baseline validation={'WT': {'dsc_mean': 0.5469611450720908, 'dsc_n': 8, 'case_recall': 1.0, 'case_recall_detected': 8, 'case_recall_total': 8, 'case_recall_misses': 0}, 'TC': {'dsc_mean': 0.37907256655319543, 'dsc_n': 8, 'case_recall': 1.0, 'case_recall_detected': 8, 'case_recall_total': 8, 'case_recall_misses': 0}, 'ET': {'dsc_mean': 0.43244524288113595, 'dsc_n': 8, 'case_recall': 1.0, 'case_recall_detected': 8, 'case_recall_total': 8, 'case_recall_misses': 0}, 'macro': {'dsc_mean': 0.4528263181688074}}
+2026-12-06 16:46:43,759 INFO model validation 1/8 case=BraTS2021_00412
+2026-12-06 16:46:54,406 INFO model validation 2/8 case=BraTS2021_01173
+2026-12-06 16:47:05,124 INFO model validation 3/8 case=BraTS2021_00000
+2026-12-06 16:47:15,727 INFO model validation 4/8 case=BraTS2021_00014
+2026-12-06 16:47:26,356 INFO model validation 5/8 case=BraTS2021_00016
+2026-12-06 16:47:37,856 INFO model validation 6/8 case=BraTS2021_00020
+2026-12-06 16:47:53,112 INFO model validation 7/8 case=BraTS2021_00030
+2026-12-06 16:48:04,888 INFO model validation 8/8 case=BraTS2021_00044
+2026-12-06 16:48:04,892 INFO segresnet history={'epoch': 1, 'loss': 1.6011598110198975, 'steps': 8}
+2026-12-06 16:48:04,893 INFO segresnet validation={'WT': {'dsc_mean': 0.0820487694242937, 'dsc_n': 8, 'case_recall': 1.0, 'case_recall_detected': 8, 'case_recall_total': 8, 'case_recall_misses': 0}, 'TC': {'dsc_mean': 0.06598164581798205, 'dsc_n': 8, 'case_recall': 1.0, 'case_recall_detected': 8, 'case_recall_total': 8, 'case_recall_misses': 0}, 'ET': {'dsc_mean': 0.0824362761808574, 'dsc_n': 8, 'case_recall': 1.0, 'case_recall_detected': 8, 'case_recall_total': 8, 'case_recall_misses': 0}, 'macro': {'dsc_mean': 0.07682223047437771}}
+2026-12-06 16:48:04,894 INFO completed smoke run
