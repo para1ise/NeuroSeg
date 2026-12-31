@@ -1,0 +1,120 @@
+{
+  "profile": "fold0_smoke",
+  "selection": {
+    "fold": 0,
+    "baseline_train": [
+      "BraTS2021_01350",
+      "BraTS2021_01179",
+      "BraTS2021_01477",
+      "BraTS2021_00008",
+      "BraTS2021_00003",
+      "BraTS2021_00002",
+      "BraTS2021_00005",
+      "BraTS2021_00006",
+      "BraTS2021_00009",
+      "BraTS2021_00011",
+      "BraTS2021_00012",
+      "BraTS2021_00017",
+      "BraTS2021_00018",
+      "BraTS2021_00019",
+      "BraTS2021_00021",
+      "BraTS2021_00022",
+      "BraTS2021_00024",
+      "BraTS2021_00025",
+      "BraTS2021_00026",
+      "BraTS2021_00028",
+      "BraTS2021_00031",
+      "BraTS2021_00032",
+      "BraTS2021_00033",
+      "BraTS2021_00035",
+      "BraTS2021_00036",
+      "BraTS2021_00043",
+      "BraTS2021_00045",
+      "BraTS2021_00048",
+      "BraTS2021_00049",
+      "BraTS2021_00051",
+      "BraTS2021_00052",
+      "BraTS2021_00053",
+      "BraTS2021_00056",
+      "BraTS2021_00058",
+      "BraTS2021_00059",
+      "BraTS2021_00060",
+      "BraTS2021_00061",
+      "BraTS2021_00063",
+      "BraTS2021_00064",
+      "BraTS2021_00068"
+    ],
+    "model_train": [
+      "BraTS2021_01350",
+      "BraTS2021_01179",
+      "BraTS2021_01477",
+      "BraTS2021_00008",
+      "BraTS2021_00003",
+      "BraTS2021_00002",
+      "BraTS2021_00005",
+      "BraTS2021_00006"
+    ],
+    "validation": [
+      "BraTS2021_00412",
+      "BraTS2021_01173",
+      "BraTS2021_00000",
+      "BraTS2021_00014",
+      "BraTS2021_00016",
+      "BraTS2021_00020",
+      "BraTS2021_00030",
+      "BraTS2021_00044"
+    ]
+  },
+  "config": {
+    "seed": 42,
+    "fold": 0,
+    "orientation": "RAS",
+    "spacing": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "patch_size": [
+      128,
+      128,
+      128
+    ],
+    "smoke_patch_size": [
+      64,
+      64,
+      64
+    ],
+    "overlap": 0.25,
+    "threshold_grid": [
+      -0.5,
+      0.0,
+      0.5,
+      1.0,
+      1.5,
+      2.0
+    ],
+    "calibration_stride": 4,
+    "crop_margin": 8,
+    "learning_rate": 0.0001,
+    "weight_decay": 1e-05,
+    "epochs": 1,
+    "model": {
+      "spatial_dims": 3,
+      "in_channels": 2,
+      "out_channels": 3,
+      "init_filters": 16,
+      "blocks_down": [
+        1,
+        2,
+        2,
+        4
+      ],
+      "blocks_up": [
+        1,
+        1,
+        1
+      ],
+      "dropout_prob": 0.2
+    }
+  }
+}
