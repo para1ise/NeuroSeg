@@ -22,25 +22,31 @@ class CaseData:
 
 
 def _read_canonical(path: Path, *, is_mask: bool) -> tuple[np.ndarray, np.ndarray]:
-    image = nib.as_closest_canonical(nib.load(path))
+    return read_canonical(nib.load(path), path.name, is_mask=is_mask)
+
+
+def read_canonical(image, name: str, *, is_mask: bool = False) -> tuple[np.ndarray, np.ndarray]:
+    """Validate a loaded NIfTI and read its data in RAS order."""
     if len(image.shape) != 3 or not all(image.shape):
-        raise ValueError(f"Ожидался непустой 3D NIfTI: {path.name}")
+        raise ValueError(f"Ожидался непустой 3D NIfTI: {name}")
     affine = np.asarray(image.affine, dtype=np.float64)
     if not np.isfinite(affine).all() or np.linalg.matrix_rank(affine[:3, :3]) != 3:
-        raise ValueError(f"Неверный affine: {path.name}")
+        raise ValueError(f"Неверный affine: {name}")
+    image = nib.as_closest_canonical(image)
+    affine = np.asarray(image.affine, dtype=np.float64)
     orientation = "".join(nib.aff2axcodes(affine))
     if orientation != "RAS":
-        raise ValueError(f"{path.name}: после канонизации получена ориентация {orientation}")
+        raise ValueError(f"{name}: после канонизации получена ориентация {orientation}")
     spacing = nib.affines.voxel_sizes(affine)
     if not np.allclose(spacing, (1.0, 1.0, 1.0), atol=1e-3, rtol=0):
-        raise ValueError(f"{path.name}: spacing={spacing}, ожидается 1x1x1 мм")
+        raise ValueError(f"{name}: spacing={spacing}, ожидается 1x1x1 мм")
     data = image.get_fdata(dtype=np.float64 if is_mask else np.float32)
     if not np.isfinite(data).all() or (not is_mask and not np.any(data)):
-        raise ValueError(f"Пустой массив или NaN/Inf: {path.name}")
+        raise ValueError(f"Пустой массив или NaN/Inf: {name}")
     return data, affine
 
 
-def _check_geometry(
+def check_geometry(
     name: str,
     shape: tuple[int, ...],
     affine: np.ndarray,
@@ -67,10 +73,8 @@ def load_case(case_dir: Path) -> CaseData:
 
     reference_shape = arrays["flair"].shape
     reference_affine = affines["flair"]
-    _check_geometry(
-        "T1ce", arrays["t1ce"].shape, affines["t1ce"], reference_shape, reference_affine
-    )
-    _check_geometry("seg", arrays["seg"].shape, affines["seg"], reference_shape, reference_affine)
+    check_geometry("T1ce", arrays["t1ce"].shape, affines["t1ce"], reference_shape, reference_affine)
+    check_geometry("seg", arrays["seg"].shape, affines["seg"], reference_shape, reference_affine)
 
     labels = np.rint(arrays["seg"]).astype(np.int16)
     allowed = {0, 1, 2, 4}

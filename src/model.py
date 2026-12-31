@@ -20,8 +20,8 @@ def seed_everything(seed: int) -> None:
     torch.manual_seed(seed)
 
 
-def build_model():
-    return SegResNet(**MODEL_CONFIG)
+def build_model(config=None):
+    return SegResNet(**(MODEL_CONFIG if config is None else config))
 
 
 class MultiLabelDiceBCE(torch.nn.Module):
@@ -58,11 +58,11 @@ def train_one_epoch(model, cases: list[CaseData], patch_size, learning_rate, wei
 
 
 @torch.inference_mode()
-def predict_case(model, case: CaseData, patch_size, overlap=0.25):
+def predict_case(model, case: CaseData, patch_size, overlap=0.25, *, crop_margin=8):
     model.eval()
     normalized = normalize_channels(case.image)
     # На инференсе область кропа определяется только входными каналами.
-    cropped, _, slices = foreground_crop(normalized, {}, margin=8)
+    cropped, _, slices = foreground_crop(normalized, {}, margin=crop_margin)
     inputs = torch.from_numpy(cropped[None]).float()
     logits = sliding_window_inference(
         inputs,
@@ -71,6 +71,8 @@ def predict_case(model, case: CaseData, patch_size, overlap=0.25):
         predictor=model,
         overlap=overlap,
         mode="gaussian",
+        sw_device=next(model.parameters()).device,
+        device=inputs.device,
     )[0]
     probabilities = torch.sigmoid(logits).cpu().numpy()
     cropped_prediction = {name: probabilities[index] > 0.5 for index, name in enumerate(REGIONS)}
